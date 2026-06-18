@@ -1,0 +1,87 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of an aircraft on the tarmac at sunset with ground support equipment, alongside notes on safety and 24/7 operations">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3F0099"/>
+      <stop offset="55%" stop-color="#902891"/>
+      <stop offset="100%" stop-color="#FC8244"/>
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FD873D"/>
+      <stop offset="50%" stop-color="#FC8244"/>
+      <stop offset="100%" stop-color="#F8674C"/>
+    </linearGradient>
+    <linearGradient id="groundGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#47009A"/>
+      <stop offset="100%" stop-color="#3F0099"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#skyGrad)"/>
+
+  <!-- sun / glow -->
+  <circle cx="560" cy="300" r="150" fill="url(#sunGrad)" opacity="0.85"/>
+  <circle cx="560" cy="300" r="220" fill="url(#sunGrad)" opacity="0.18"/>
+
+  <!-- ground -->
+  <rect x="0" y="520" width="800" height="280" fill="url(#groundGrad)"/>
+  <!-- runway centerline -->
+  <g stroke="#FEFDFC" stroke-opacity="0.5" stroke-width="6" stroke-dasharray="40 30">
+    <line x1="0" y1="700" x2="800" y2="700"/>
+  </g>
+  <g stroke="#FEFDFC" stroke-opacity="0.15" stroke-width="2">
+    <line x1="0" y1="560" x2="800" y2="560"/>
+    <line x1="0" y1="620" x2="800" y2="620"/>
+    <line x1="0" y1="760" x2="800" y2="760"/>
+  </g>
+
+  <!-- aircraft silhouette -->
+  <g fill="#FEFDFC" fill-opacity="0.95">
+    <path d="M120 520 L520 520 L600 480 L630 480 L630 500 L560 530 L 560 545 L 120 545 Z"/>
+    <path d="M260 520 L210 460 L250 460 L320 520 Z"/>
+    <path d="M380 520 L420 470 L455 470 L440 520 Z"/>
+    <path d="M120 525 L70 555 L70 535 L120 510 Z"/>
+    <circle cx="600" cy="540" r="8"/>
+    <path d="M610 520 L660 500 L668 510 L630 535 Z"/>
+  </g>
+
+  <!-- ground support: pushback tug -->
+  <g fill="#FEFDFC" fill-opacity="0.85">
+    <rect x="150" y="620" width="90" height="40" rx="6"/>
+    <rect x="170" y="595" width="40" height="28" rx="4"/>
+    <circle cx="170" cy="668" r="14"/>
+    <circle cx="225" cy="668" r="14"/>
+  </g>
+
+  <!-- baggage cart -->
+  <g fill="#FEFDFC" fill-opacity="0.85">
+    <rect x="330" y="640" width="60" height="34" rx="4"/>
+    <rect x="400" y="635" width="60" height="39" rx="4"/>
+    <rect x="470" y="640" width="60" height="34" rx="4"/>
+    <circle cx="350" cy="680" r="10"/>
+    <circle cx="375" cy="680" r="10"/>
+    <circle cx="420" cy="680" r="10"/>
+    <circle cx="445" cy="680" r="10"/>
+    <circle cx="490" cy="680" r="10"/>
+    <circle cx="515" cy="680" r="10"/>
+  </g>
+
+  <!-- glass info panel -->
+  <rect x="60" y="60" width="340" height="190" rx="28" fill="#FEFDFC" fill-opacity="0.14" stroke="#FEFDFC" stroke-opacity="0.4" stroke-width="2"/>
+  <g transform="translate(100,100)">
+    <!-- shield icon -->
+    <g stroke="#FEFDFC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 0 L40 8 L40 28 C40 44 28 54 20 60 C12 54 0 44 0 28 L0 8 Z M8 28 L18 38 L34 16"/>
+    </g>
+    <text x="60" y="20" fill="#FEFDFC" font-family="Arial, sans-serif" font-size="22" font-weight="700">Safety First</text>
+    <text x="60" y="46" fill="#FEFDFC" fill-opacity="0.85" font-family="Arial, sans-serif" font-size="16">Trained ground crews</text>
+  </g>
+  <g transform="translate(100,170)">
+    <!-- clock icon -->
+    <g stroke="#FEFDFC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="20" cy="20" r="20"/>
+      <path d="M20 8 L20 20 L30 26"/>
+    </g>
+    <text x="60" y="20" fill="#FEFDFC" font-family="Arial, sans-serif" font-size="22" font-weight="700">24/7 Operations</text>
+    <text x="60" y="46" fill="#FEFDFC" fill-opacity="0.85" font-family="Arial, sans-serif" font-size="16">Round-the-clock support</text>
+  </g>
+</svg>
